@@ -18,7 +18,8 @@ it here).
 
 - [x] Lockfile committed (`package-lock.json`, made by npm 11.19.1).
 - [x] Exact versions pinned in `package.json` (no `^` or `~`).
-- [x] Dependabot off (no `.github/dependabot.yml`; Dependabot alerts and security updates off in the
-  repo settings).
+- [ ] Dependabot off (no `.github/dependabot.yml`; Dependabot alerts and security updates off in the
+  repo settings). Not yet: the org's enforced security configuration "Dependabot only" keeps alerts
+  and security updates on; an org owner must take this repo out of it.
 - [ ] Team `fixture-testers` granted write access.
 - [x] `proof.mjs` chained in the build script: `"build": "node proof.mjs && astro build"`.
