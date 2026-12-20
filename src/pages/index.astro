@@ -1,0 +1,14 @@
+---
+import proof from "../../proof.data.json";
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>{proof.fixture}</title>
+  </head>
+  <body>
+    <h1>{proof.fixture}</h1>
+    <p>{proof.case}</p>
+    <pre>{JSON.stringify(proof, null, 2)}</pre>
+  </body>
+</html>

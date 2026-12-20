@@ -1,0 +1,13 @@
+{
+  "name": "fixture-astro-public",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "node proof.mjs && astro build"
+  },
+  "dependencies": {
+    "astro": "7.5.2"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "fixture": "fixture-astro-public",
+  "case": "a public repository builds through our GitHub App like a private one"
+}
